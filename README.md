@@ -28,6 +28,7 @@ brent-oil-analysis/
 │   ├── load_data.py               # Data loading function
 │   ├── preprocess.py              # Cleaning & preprocessing
 │   ├── visualizations.py          # Plotting utilities
+|   ├── Structural_Tabular_Events_Data.py      # creating oil_market_events.csv
 │   └── time_series_utils.py       # ADF test and helpers
 ├── reports/
 │   ├── assumptions_and_limits.md  # Limitations & causal discussion
